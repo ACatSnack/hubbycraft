@@ -16,7 +16,7 @@ downloaded from Modrinth/CurseForge when the game starts.
 5. Instance settings > Custom commands > tick "Custom commands", and set **Pre-launch command** to:
 
    ```
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar PACK_URL
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/ACatSnack/hubbycraft/main/pack.toml
    ```
 
 6. Launch. The first start is slow while it downloads; later starts take a few seconds and only
