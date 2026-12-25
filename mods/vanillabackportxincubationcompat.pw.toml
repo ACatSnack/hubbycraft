@@ -1,0 +1,21 @@
+filename = 'vbincubationcompat-1.6.jar'
+name = 'Vanilla Backport X Incubation Compat'
+side = 'both'
+
+[download]
+hash = 'ed54581fa22fe1adecbb91bb173403d3a4648413c63dae6f8a7a60251ded626ac2af07112cf1ea76ed0d2c8ba5d73abdc040c3b7d8fb94c9a4bd91e234492b3c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/lNGTX5Va/versions/b8nfyDAP/vbincubationcompat-1.6.jar'
+
+[update.modrinth]
+mod-id = 'lNGTX5Va'
+version = 'b8nfyDAP'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'A4Xrv60A'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '6xwxDTgf'
+type = 'REQUIRED'

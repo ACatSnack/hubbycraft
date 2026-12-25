@@ -1,0 +1,43 @@
+filename = 'colorful_armor_bar-2.0.0.jar'
+name = 'Colorful Armor Bar'
+side = 'both'
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2',
+    '26.3',
+    '26.4'
+]
+
+[download]
+hash = '2cccd2e76cd1df902321c46f1d40423ce853a009b87b5612fceca65129a60990606d308064221d11afb15201bfb53c9c5a9364d101f0064bd9e0aeafda7e8f65'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kQZ7uiYu/versions/DYo0uwMK/colorful_armor_bar-2.0.0.jar'
+
+[update.modrinth]
+mod-id = 'kQZ7uiYu'
+version = 'DYo0uwMK'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9tBNzmjo'
+type = 'REQUIRED'

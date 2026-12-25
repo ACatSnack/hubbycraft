@@ -1,0 +1,13 @@
+name = "Minecraft Modpack"
+author = "Moontail"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d69fce75832a3bf56693b7fe0881dea6ef318c3cb5c96cc4b16c3f0c751ff334"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

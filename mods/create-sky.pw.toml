@@ -1,0 +1,12 @@
+filename = 'createsky-0.1.2.jar'
+name = 'Create: Sky'
+side = 'both'
+
+[download]
+hash = 'f63505a620ea2ff05e9eddc1f57a9dd66ce8f7ce'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9772735
+project-id = 1809901

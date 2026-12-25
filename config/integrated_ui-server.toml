@@ -1,0 +1,68 @@
+#Features of the integrated inventory. Changes apply the next time the inventory is opened.
+[features]
+	#Show container items carried in the inventory (shulker boxes, Supplementaries sacks and the like) in the
+	#band above the main inventory.
+	containerItemsInBand = true
+	#How containerItemList is used. true: it is a whitelist, and only the container items on it are shown in
+	#the band (the integrated_ui:band_excluded tag and ignoreContainerItemsUpToSlots are ignored). false: it is
+	#a blacklist, and every container item found is shown except those on it. Backpacked and Quark backpacks
+	#aren't affected either way.
+	containerItemListIsWhitelist = true
+	#The container items whitelisted or blacklisted (see containerItemListIsWhitelist): item ids
+	#(e.g. "minecraft:shulker_box") or item tags starting with # (e.g. "#c:shulker_boxes"). Items left out
+	#aren't shown in the band or opened in a screen of their own. The server log lists every container item
+	#found, and whether it is shown, when a world loads. By default it whitelists vanilla shulker boxes and
+	#Supplementaries sacks (which takes in Supplementaries Squared's dyed sacks); a blacklist would usually
+	#start out empty.
+	containerItemList = ["#c:shulker_boxes", "#supplementaries:sacks"]
+	#Container items with this many slots or fewer are left out of the band, and aren't opened in a screen of
+	#their own, so small ones don't clutter it. 0 shows them all. Doesn't apply to whitelisted items.
+	# Default: 1
+	# Range: 0 ~ 256
+	ignoreContainerItemsUpToSlots = 1
+	#Allow container items in the integrated_ui:opens_own_screen tag to be opened in a screen of their own,
+	#by right-clicking them in the inventory (or any container screen) or with the button in the band header.
+	containerItemScreens = true
+	#Show a Bundles page in the band, with a slot for each bundle (or bundle-like item) carried in the
+	#inventory or worn in a Curios/Accessories slot. Scroll over a slot to pick an item in the bundle, and
+	#click to take it out or to put the held item in.
+	bundlesInBand = true
+	#Show a Mount page first in the band while riding something with an inventory or equipment (horses,
+	#donkeys, llamas, camels, chest boats, modded mounts), in place of its own screen. The page has a button
+	#to open that screen anyway.
+	mountsInBand = true
+	#How mountList is used. true: it is a whitelist, and only the mounts on it get a Mount page (the
+	#integrated_ui:mount_excluded entity type tag is ignored). false: it is a blacklist, and every mount gets
+	#one except those on it or in that tag. Mounts left out keep their own screen.
+	mountListIsWhitelist = false
+	#The mounts whitelisted or blacklisted (see mountListIsWhitelist): entity type ids
+	#(e.g. "minecraft:horse") or entity type tags starting with # (e.g. "#c:boats").
+	mountList = []
+	#Show the rename button in the band header, for renaming the shown backpack or container item.
+	renaming = true
+	#Show Curios/Accessories slots in a panel on the left of the inventory.
+	equipmentSlots = true
+
+#Integration with other mods. Turning one off makes Integrated UI act as if that mod wasn't installed;
+#the mod itself keeps working on its own. Each has no effect if the mod isn't installed.
+[compat]
+	#Backpacked: show equipped backpacks in the band, with Backpacked's slot unlocking.
+	backpacked = true
+	#Quark: show the worn Quark backpack in the band in place of Quark's own backpack screen, show seed
+	#pouches on the Bundles page, and give the integrated inventory Quark's inventory buttons and keybinds.
+	quark = true
+	#Curios: show Curios slots in the equipment panel (when Accessories isn't used instead).
+	curios = true
+	#Accessories: show Accessories slots in the equipment panel. Takes precedence over Curios.
+	accessories = true
+	#Supplementaries: open sacks in Supplementaries' own sack screen. When off, sacks are shown like any
+	#other container item.
+	supplementaries = true
+	#Ars Nouveau: right-clicking a spell book in the inventory opens its spell crafting screen
+	#(see also rightClickOpensSpellBooks in the client config).
+	arsNouveau = true
+	#Create: right-clicking a filter in the inventory opens its screen (see also rightClickOpensFilters in the
+	#client config).
+	create = true
+	#Create Diesel Generators: show track layers bags on the Bundles page.
+	dieselGenerators = true

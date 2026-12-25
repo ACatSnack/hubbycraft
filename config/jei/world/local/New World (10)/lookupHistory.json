@@ -1,0 +1,4 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"minecraft:compass","components":"{\"quark:compass_in_nether\":0b,\"quark:is_compass_calculated\":1b}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

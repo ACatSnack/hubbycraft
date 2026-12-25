@@ -1,0 +1,34 @@
+/*
+ * Colorful Armor Bar client configuration
+ */
+{
+  /*
+   * Combine armor with the same icon, glint state, and trim appearance; show the largest group first.
+   * Default: true
+   */
+  group_matching_armor: true,
+
+  /*
+   * Animate armor icon changes with a wipe.
+   * Default: true
+   */
+  armor_icon_animation: true,
+
+  /*
+   * Show a red pulse when armor takes damage.
+   * Default: true
+   */
+  damage_pulse: true,
+
+  /*
+   * Show a cyan pulse when armor is repaired.
+   * Default: true
+   */
+  repair_pulse: true,
+
+  /*
+   * Show a pulsing highlight on amethyst, diamond, and emerald trims.
+   * Default: true
+   */
+  trim_glow: true
+}

@@ -1,0 +1,13 @@
+filename = 'stackcraft-1.21.1-0.6.0.jar'
+name = 'Stackcraft'
+side = 'both'
+
+[download]
+hash = '94358636320e455651db34a86ccb7b33c68959c1572d64cfecf7f32c7ed5ce7e32a823a9fb3a29fa480d81e30dd5906bfe5e215f0a3dca0596183f0972e81e18'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rh82xaTM/versions/tkYxUrPI/stackcraft-1.21.1-0.6.0.jar'
+
+[update.modrinth]
+mod-id = 'rh82xaTM'
+version = 'tkYxUrPI'

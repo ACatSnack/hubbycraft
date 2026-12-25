@@ -1,0 +1,14 @@
+{
+  "mountainMass": 1.0,
+  "valleyLength": 1.0,
+  "riverWidth": 1.0,
+  "pondSize": 1.0,
+  "pondDepth": 1.0,
+  "mountainMin": 177,
+  "mountainMax": 205,
+  "buildTop": 320,
+  "cloudHeight": 256,
+  "streams": true,
+  "villages": false,
+  "removeOceans": true
+}

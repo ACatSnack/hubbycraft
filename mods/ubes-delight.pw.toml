@@ -1,0 +1,33 @@
+filename = 'ubesdelight-neoforge-1.21.1-0.4.16.jar'
+name = "Ube's Delight"
+side = 'both'
+
+[download]
+hash = 'f875179c59e9e125abfa02cd2c14b1dc2befa8a89ca4cd04bcdefefeebfdb1a7c2bdfd2489e36083f9e6125bb541eb64c267d3f93cb61b8d6155eb03ed674914'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/PYjpoAys/versions/t5FZh6iF/ubesdelight-neoforge-1.21.1-0.4.16.jar'
+
+[update.modrinth]
+mod-id = 'PYjpoAys'
+version = 't5FZh6iF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nfn13YXA'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'R2OftAxM'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'codAaoxh'
+type = 'EMBEDDED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'

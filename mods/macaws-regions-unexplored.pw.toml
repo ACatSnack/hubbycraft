@@ -1,0 +1,57 @@
+filename = 'mcwregionsunexplored-neoforge-1.21.1-1.6.jar'
+name = "Macaw's Regions Unexplored"
+side = 'both'
+
+[download]
+hash = '00f6d989f064a60fcb595fa55cae9b9003c856eae96b8a9cd42556a5d7713008b714383fc8578839acb70aaef39ea28537516923d5756912231f0d1e8029abe1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4d7eGKIA/versions/wPxadWot/mcwregionsunexplored-neoforge-1.21.1-1.6.jar'
+
+[update.modrinth]
+mod-id = '4d7eGKIA'
+version = 'wPxadWot'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'C7I0BCni'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'GmwLse2I'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'cl5ec0Qm'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'GURcjz8O'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'kNxa8z3e'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'VRLhWB91'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'dtWC90iB'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'B8jaH3P1'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'n2fvCDlM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'iP3wH1ha'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Tkikq67H'
+type = 'REQUIRED'

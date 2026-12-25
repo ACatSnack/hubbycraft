@@ -1,0 +1,12 @@
+filename = 'integrated_ui-1.2.0.jar'
+name = 'Integrated UI'
+side = 'both'
+
+[download]
+hash = '7d38ad1b35e64e7b621f9ee0c02ecb104e171e03'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9552539
+project-id = 1735995

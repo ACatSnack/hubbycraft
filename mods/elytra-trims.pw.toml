@@ -1,0 +1,21 @@
+filename = 'elytratrims-neoforge-3.10.1+1.21.1.jar'
+name = 'Elytra Trims'
+side = 'both'
+
+[download]
+hash = '3c226988db9cf0af879c6dcc5d0fd32bdd1fedd613a005ebf1a1f13633c3f4e2afd47876d665c84e1a0e36e94efe00fc2deee359d7038e3cbd116395bd522382'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/XpzGz7KD/versions/mJHFiDwZ/elytratrims-neoforge-3.10.1%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'XpzGz7KD'
+version = 'mJHFiDwZ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'OPTIONAL'

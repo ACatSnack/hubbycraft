@@ -1,0 +1,588 @@
+{
+  "configVersion": 16,
+  "helmetOpacity": 1.0,
+  "chestOpacity": 1.0,
+  "legsOpacity": 1.0,
+  "bootsOpacity": 1.0,
+  "helmetGlint": true,
+  "chestGlint": true,
+  "legsGlint": true,
+  "bootsGlint": true,
+  "enableCombatDetection": true,
+  "opacityAffectingElytra": false,
+  "elytraOpacity": 1.0,
+  "elytraInFlight": true,
+  "elytraGlint": true,
+  "opacityAffectingHatOrSkull": false,
+  "affectAccessories": false,
+  "affectHeadAccessory": true,
+  "affectChestAccessory": true,
+  "affectLegsAccessory": true,
+  "affectFeetAccessory": true,
+  "disableArmorHider": false,
+  "disableArmorHiderForOthers": false,
+  "usePlayerSettingsWhenUndeterminable": true,
+  "offHandOpacity": 1.0,
+  "exclusionItems": {
+    "items": {
+      "HEAD": {
+        "minecraft:leather_helmet": {
+          "displayName": "Leather Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_helmet": {
+          "displayName": "Chainmail Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_helmet": {
+          "displayName": "Iron Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_helmet": {
+          "displayName": "Golden Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_helmet": {
+          "displayName": "Diamond Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_helmet": {
+          "displayName": "Netherite Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:turtle_helmet": {
+          "displayName": "Turtle Helmet",
+          "shouldIgnore": false
+        }
+      },
+      "CHEST": {
+        "minecraft:leather_chestplate": {
+          "displayName": "Leather Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_chestplate": {
+          "displayName": "Chainmail Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_chestplate": {
+          "displayName": "Iron Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_chestplate": {
+          "displayName": "Golden Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_chestplate": {
+          "displayName": "Diamond Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_chestplate": {
+          "displayName": "Netherite Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:elytra": {
+          "displayName": "Elytra",
+          "shouldIgnore": false
+        }
+      },
+      "LEGS": {
+        "minecraft:leather_leggings": {
+          "displayName": "Leather Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_leggings": {
+          "displayName": "Chainmail Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_leggings": {
+          "displayName": "Iron Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_leggings": {
+          "displayName": "Golden Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_leggings": {
+          "displayName": "Diamond Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_leggings": {
+          "displayName": "Netherite Leggings",
+          "shouldIgnore": false
+        }
+      },
+      "FEET": {
+        "minecraft:leather_boots": {
+          "displayName": "Leather Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_boots": {
+          "displayName": "Chainmail Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_boots": {
+          "displayName": "Iron Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_boots": {
+          "displayName": "Golden Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_boots": {
+          "displayName": "Diamond Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_boots": {
+          "displayName": "Netherite Boots",
+          "shouldIgnore": false
+        }
+      },
+      "OFFHAND": {
+        "minecraft:shield": {
+          "displayName": "Shield",
+          "shouldIgnore": false
+        },
+        "farmersdelight:golden_knife": {
+          "displayName": "Golden Knife",
+          "shouldIgnore": false
+        }
+      },
+      "MAINHAND": {
+        "minecraft:stick": {
+          "displayName": "Stick",
+          "shouldIgnore": false
+        },
+        "dynamictrees:acacia_seed": {
+          "displayName": "Acacia Seed",
+          "shouldIgnore": false
+        },
+        "minecraft:acacia_log": {
+          "displayName": "Acacia Log",
+          "shouldIgnore": false
+        },
+        "minecraft:crafting_table": {
+          "displayName": "Crafting Table",
+          "shouldIgnore": false
+        },
+        "minecraft:wooden_pickaxe": {
+          "displayName": "Wooden Pickaxe",
+          "shouldIgnore": false
+        },
+        "minecraft:dirt": {
+          "displayName": "Dirt",
+          "shouldIgnore": false
+        },
+        "minecraft:coarse_dirt": {
+          "displayName": "Coarse Dirt",
+          "shouldIgnore": false
+        },
+        "dtru:socotra_seed": {
+          "displayName": "Socotra Seed",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:socotra_planks": {
+          "displayName": "Socotra Planks",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_pickaxe": {
+          "displayName": "Stone Pickaxe",
+          "shouldIgnore": false
+        },
+        "minecraft:cobblestone": {
+          "displayName": "Cobblestone",
+          "shouldIgnore": false
+        },
+        "minecraft:coal": {
+          "displayName": "Coal",
+          "shouldIgnore": false
+        },
+        "apotheosis:gem": {
+          "displayName": "Flawed Gem of the Warlord",
+          "shouldIgnore": false
+        },
+        "minecraft:wheat": {
+          "displayName": "Wheat",
+          "shouldIgnore": false
+        },
+        "fruitsdelight:blueberry": {
+          "displayName": "Blueberry",
+          "shouldIgnore": false
+        },
+        "minecraft:bread": {
+          "displayName": "Bread",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_axe": {
+          "displayName": "Stone Axe",
+          "shouldIgnore": false
+        },
+        "minecraft:black_wool": {
+          "displayName": "Black Wool",
+          "shouldIgnore": false
+        },
+        "minecraft:leather": {
+          "displayName": "Leather",
+          "shouldIgnore": false
+        },
+        "minecraft:bow": {
+          "displayName": "Unidentified Bow",
+          "shouldIgnore": false
+        },
+        "minecraft:red_bed": {
+          "displayName": "Red Bed",
+          "shouldIgnore": false
+        },
+        "minecraft:emerald": {
+          "displayName": "Emerald",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_stairs": {
+          "displayName": "Oak Stairs",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_planks": {
+          "displayName": "Oak Planks",
+          "shouldIgnore": false
+        },
+        "minecraft:carrot": {
+          "displayName": "Carrot",
+          "shouldIgnore": false
+        },
+        "biomesoplenty:lavender": {
+          "displayName": "Lavender",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:socotra_boat": {
+          "displayName": "Socotra Boat",
+          "shouldIgnore": false
+        },
+        "minecraft:item_frame": {
+          "displayName": "Item Frame",
+          "shouldIgnore": false
+        },
+        "irons_spellbooks:arcane_essence": {
+          "displayName": "Arcane Essence",
+          "shouldIgnore": false
+        },
+        "minecraft:string": {
+          "displayName": "String",
+          "shouldIgnore": false
+        },
+        "minecraft:apple": {
+          "displayName": "Apple",
+          "shouldIgnore": false
+        },
+        "farmersdelight:mutton_chops": {
+          "displayName": "Raw Mutton Chops",
+          "shouldIgnore": false
+        },
+        "minecraft:furnace": {
+          "displayName": "Furnace",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_pickaxe": {
+          "displayName": "Iron Pickaxe",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_axe": {
+          "displayName": "Iron Axe",
+          "shouldIgnore": false
+        },
+        "farmersdelight:cooked_mutton_chops": {
+          "displayName": "Cooked Mutton Chops",
+          "shouldIgnore": false
+        },
+        "minecraft:torch": {
+          "displayName": "Torch",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_bricks": {
+          "displayName": "Stone Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:rotten_flesh": {
+          "displayName": "Rotten Flesh",
+          "shouldIgnore": false
+        },
+        "minecraft:enchanted_book": {
+          "displayName": "Enchanted Book",
+          "shouldIgnore": false
+        },
+        "minecraft:arrow": {
+          "displayName": "Arrow",
+          "shouldIgnore": false
+        },
+        "farmersdelight:golden_knife": {
+          "displayName": "Golden Knife",
+          "shouldIgnore": false
+        },
+        "minecraft:egg": {
+          "displayName": "Chicken Egg",
+          "shouldIgnore": false
+        },
+        "fruitsdelight:lemon": {
+          "displayName": "Lemon",
+          "shouldIgnore": false
+        },
+        "minecraft:beetroot": {
+          "displayName": "Beetroot",
+          "shouldIgnore": false
+        },
+        "minecraft:crossbow": {
+          "displayName": "Crossbow",
+          "shouldIgnore": false
+        },
+        "supplementaries:cartographers_quill": {
+          "displayName": "Pillager Outpost Map",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_shovel": {
+          "displayName": "Unidentified Stone Shovel",
+          "shouldIgnore": false
+        },
+        "minecraft:blast_furnace": {
+          "displayName": "Blast Furnace",
+          "shouldIgnore": false
+        },
+        "ubesdelight:ube": {
+          "displayName": "Ube",
+          "shouldIgnore": false
+        },
+        "fruitsdelight:orange_sapling": {
+          "displayName": "Orange Sapling",
+          "shouldIgnore": false
+        },
+        "minecraft:wheat_seeds": {
+          "displayName": "Wheat Seeds",
+          "shouldIgnore": false
+        },
+        "minecraft:spider_eye": {
+          "displayName": "Spider Eye",
+          "shouldIgnore": false
+        },
+        "farmersdelight:onion": {
+          "displayName": "Onion",
+          "shouldIgnore": false
+        },
+        "minecraft:brown_egg": {
+          "displayName": "Brown Egg",
+          "shouldIgnore": false
+        },
+        "minecraft:sugar_cane": {
+          "displayName": "Sugar Cane",
+          "shouldIgnore": false
+        },
+        "waystones:waystone": {
+          "displayName": "Waystone",
+          "shouldIgnore": false
+        },
+        "minecraft:stonecutter": {
+          "displayName": "Stonecutter",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_sword": {
+          "displayName": "Unidentified Stone Sword",
+          "shouldIgnore": false
+        },
+        "quark:oak_chest": {
+          "displayName": "Oak Chest",
+          "shouldIgnore": false
+        },
+        "minecraft:raw_iron": {
+          "displayName": "Raw Iron",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_pickaxe": {
+          "displayName": "Diamond Pickaxe",
+          "shouldIgnore": false
+        },
+        "minecraft:calcite": {
+          "displayName": "Calcite",
+          "shouldIgnore": false
+        },
+        "minecraft:raw_gold": {
+          "displayName": "Raw Gold",
+          "shouldIgnore": false
+        }
+      }
+    }
+  },
+  "showSettingsInSkinCustomization": false,
+  "settingsScreenLocation": "OPTIONS_SCREEN",
+  "inCombatUseDefaultModel": false,
+  "hiddenModelBehaviour": "VANILLA_SEAMS",
+  "showShieldWhenBlocking": false,
+  "disableArmorHiderOnInvisibility": false,
+  "individualConfigurations": {},
+  "useGlobalOverrideForAllPlayers": false,
+  "globalPlayerOverride": {
+    "configVersion": 16,
+    "helmetOpacity": 1.0,
+    "chestOpacity": 1.0,
+    "legsOpacity": 1.0,
+    "bootsOpacity": 1.0,
+    "helmetGlint": true,
+    "chestGlint": true,
+    "legsGlint": true,
+    "bootsGlint": true,
+    "enableCombatDetection": true,
+    "opacityAffectingElytra": false,
+    "elytraOpacity": 1.0,
+    "elytraInFlight": true,
+    "elytraGlint": true,
+    "opacityAffectingHatOrSkull": false,
+    "affectAccessories": false,
+    "affectHeadAccessory": true,
+    "affectChestAccessory": true,
+    "affectLegsAccessory": true,
+    "affectFeetAccessory": true,
+    "disableArmorHider": false,
+    "disableArmorHiderForOthers": false,
+    "usePlayerSettingsWhenUndeterminable": true,
+    "offHandOpacity": 1.0,
+    "exclusionItems": {
+      "items": {
+        "HEAD": {
+          "minecraft:leather_helmet": {
+            "displayName": "Leather Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:chainmail_helmet": {
+            "displayName": "Chainmail Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:iron_helmet": {
+            "displayName": "Iron Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:golden_helmet": {
+            "displayName": "Golden Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:diamond_helmet": {
+            "displayName": "Diamond Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:netherite_helmet": {
+            "displayName": "Netherite Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:turtle_helmet": {
+            "displayName": "Turtle Helmet",
+            "shouldIgnore": false
+          }
+        },
+        "CHEST": {
+          "minecraft:leather_chestplate": {
+            "displayName": "Leather Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:chainmail_chestplate": {
+            "displayName": "Chainmail Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:iron_chestplate": {
+            "displayName": "Iron Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:golden_chestplate": {
+            "displayName": "Golden Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:diamond_chestplate": {
+            "displayName": "Diamond Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:netherite_chestplate": {
+            "displayName": "Netherite Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:elytra": {
+            "displayName": "Elytra",
+            "shouldIgnore": false
+          }
+        },
+        "LEGS": {
+          "minecraft:leather_leggings": {
+            "displayName": "Leather Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:chainmail_leggings": {
+            "displayName": "Chainmail Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:iron_leggings": {
+            "displayName": "Iron Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:golden_leggings": {
+            "displayName": "Golden Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:diamond_leggings": {
+            "displayName": "Diamond Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:netherite_leggings": {
+            "displayName": "Netherite Leggings",
+            "shouldIgnore": false
+          }
+        },
+        "FEET": {
+          "minecraft:leather_boots": {
+            "displayName": "Leather Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:chainmail_boots": {
+            "displayName": "Chainmail Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:iron_boots": {
+            "displayName": "Iron Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:golden_boots": {
+            "displayName": "Golden Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:diamond_boots": {
+            "displayName": "Diamond Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:netherite_boots": {
+            "displayName": "Netherite Boots",
+            "shouldIgnore": false
+          }
+        },
+        "OFFHAND": {
+          "minecraft:shield": {
+            "displayName": "Shield",
+            "shouldIgnore": false
+          }
+        }
+      }
+    },
+    "showSettingsInSkinCustomization": false,
+    "settingsScreenLocation": "OPTIONS_SCREEN",
+    "inCombatUseDefaultModel": false,
+    "hiddenModelBehaviour": "KEEP",
+    "showShieldWhenBlocking": false,
+    "disableArmorHiderOnInvisibility": false,
+    "individualConfigurations": {},
+    "useGlobalOverrideForAllPlayers": false,
+    "irisDitheringScale": 16,
+    "irisDitherPhases": 16,
+    "irisDitherResCap": 2048,
+    "irisPartialTransparencyMode": "TEMPORAL_DITHERING",
+    "syncServerSettingsInSingleplayer": true,
+    "playerId": "00000000-0000-0000-0000-000000000000",
+    "playerName": "dummy"
+  },
+  "irisDitheringScale": 16,
+  "irisDitherPhases": 16,
+  "irisDitherResCap": 2048,
+  "irisPartialTransparencyMode": "TEMPORAL_DITHERING",
+  "syncServerSettingsInSingleplayer": true,
+  "playerId": "c9f9ddd5-308b-443d-af23-f249a9919336",
+  "playerName": "ACatSnack"
+}

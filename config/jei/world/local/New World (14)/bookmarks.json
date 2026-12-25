@@ -1,0 +1,18 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:name_tag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"the_bumblezone:potent_poison\":2}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:white_wool"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"create:potato_recovery\":2}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"irons_spellbooks:copper_spell_book","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:saddle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"smallships:dockyard","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"supplementaries:flax_block_uncrafting","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"minecraft:workbench/mason_table","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":{"registryName":"minecraft:item.minecraft.potion.effect_id.minecraft.water.to.item.minecraft.potion.effect_id.minecraft.thick","ingredient":{"ingredient":{"id":"minecraft:potion","components":"{\"minecraft:potion_contents\":{potion:\"minecraft:thick\"}}"},"type":"item_stack"},"ingredient_role":"OUTPUT"},"recipeType":"minecraft:brewing","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"irons_spellbooks:arcane_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bloomingnature:baobab_slab"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:lead"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:cobblestone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:polished_tuff"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

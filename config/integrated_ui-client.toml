@@ -1,0 +1,43 @@
+#Replace the player inventory screen with the integrated inventory, which shows a band of backpack or
+#container item slots above the main inventory and an equipment slot panel on its left. What they show is
+#set in the server config (integrated_ui-server.toml).
+replaceInventoryScreen = true
+#The maximum number of backpack, shulker box or sack rows shown at once. Larger ones can be scrolled.
+#Fewer rows are shown if the screen is too short.
+# Default: 3
+# Range: 1 ~ 11
+maxVisibleRows = 3
+#Whether the Curios/Accessories slot panel on the left of the inventory is open. Changes whenever you open
+#or close it, so it stays the way you left it.
+equipmentPanelOpen = true
+#Whether the band of backpack or container item slots above the main inventory is open. Changes whenever you
+#open or close it, so it stays the way you left it.
+containerBandOpen = true
+#With Ars Nouveau installed, right-clicking a spell book in your inventory with an empty cursor opens
+#its spell crafting screen, as Quark does for shulker boxes. Works in any container screen.
+rightClickOpensSpellBooks = true
+#Right-clicking a container item in your inventory with an empty cursor opens it in its own screen, as Quark
+#does for shulker boxes. Works in any container screen (a chest's, say); closing it returns to that screen
+#(your inventory, or the chest). Applies to items in the integrated_ui:opens_own_screen tag (shulker boxes and
+#Supplementaries sacks by default). See also overrideQuarkShulkerBoxes.
+rightClickOpensContainers = true
+#With Create installed, right-clicking a filter (list, attribute or package filter) in your inventory with
+#an empty cursor opens its screen. Works in any container screen.
+rightClickOpensFilters = true
+
+#Integration with client-side mods. Turning one off makes Integrated UI act as if that mod wasn't
+#installed. Each has no effect if the mod isn't installed. Other integrations are in the server config.
+[compat]
+	#JEI: keep JEI's overlays clear of the side panels, let its "+" button fill the crafting grid, and hide
+	#the recipe book button (as JEI replaces it). Also adds a button that shows/hides JEI.
+	jei = true
+	#The Aether: add the Aether's accessories button to the integrated inventory.
+	aether = true
+	#Field Guide: add a button that opens the Field Guide below the equipment panel's buttons.
+	fieldGuide = true
+	#FTB Quests: add a button that opens the quest book below the equipment panel's buttons.
+	ftbQuests = true
+	#Quark: open shulker boxes right-clicked in the inventory in Integrated UI's screen in place of Quark's held
+	#shulker box screen, so the inventory doesn't flicker on opening and closing them (and the cursor stays put).
+	#When off, Quark opens them itself, if its allowOpeningShulkerBoxes option is on.
+	overrideQuarkShulkerBoxes = true

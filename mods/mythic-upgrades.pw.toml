@@ -1,0 +1,17 @@
+filename = 'mythicupgrades-neoforge-1.21.1-5.1.1.jar'
+name = 'Mythic Upgrades'
+side = 'both'
+
+[download]
+hash = '6568a21f01fa1844d58dc628fb5f6a54bc51e3b3ba25fe83cf4172a78cada7eb33ccda75266100520ec714df14c47a72473a033696b6016feb5740df98207008'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ERH7cFoy/versions/VBEYC2jr/mythicupgrades-neoforge-1.21.1-5.1.1.jar'
+
+[update.modrinth]
+mod-id = 'ERH7cFoy'
+version = 'VBEYC2jr'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

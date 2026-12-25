@@ -1,0 +1,17 @@
+filename = 'gofish-neoforge-1.21-2.0.1.jar'
+name = 'Go Fish Rehooked'
+side = 'both'
+
+[download]
+hash = 'eac746c67ca3e74094ddf6535dee90c0e710d2398cf2cfe743206f5f60b4a5aee51a87f55315f039611cd5df5ea95abff6848393e7a902e071106b5ec0c07074'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/nGvPJWKu/versions/W6jINS4n/gofish-neoforge-1.21-2.0.1.jar'
+
+[update.modrinth]
+mod-id = 'nGvPJWKu'
+version = 'W6jINS4n'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'PuTjrq4T'
+type = 'REQUIRED'
