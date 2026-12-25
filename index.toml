@@ -1616,8 +1616,7 @@ preserve = true
 
 [[files]]
 file = "config/xaero/minimap/client.cfg"
-hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
-preserve = true
+hash = "d59c7410c11cf210f5536470eecedf2604ae1941856f0be442a67280c6382f76"
 
 [[files]]
 file = "config/xaero/minimap/common.cfg"
@@ -1651,8 +1650,7 @@ preserve = true
 
 [[files]]
 file = "config/xaero/world-map/client.cfg"
-hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
-preserve = true
+hash = "8c014cb70eac3d91f75d2c3efa5b02b7396f5b91f0315cfc888f2b9848b1862f"
 
 [[files]]
 file = "config/xaero/world-map/common.cfg"
