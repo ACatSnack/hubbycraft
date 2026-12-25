@@ -1870,7 +1870,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorful-armor-bar.pw.toml"
-hash = "b64aab2437d46c1f30c47f312ce480da165914673c51f68733b6c488b5b80549"
+hash = "36bde28bd6af88728636ee355a0066fec214919427e694e09887f315d8cf9ece"
 metafile = true
 
 [[files]]
@@ -1980,7 +1980,7 @@ metafile = true
 
 [[files]]
 file = "mods/e4mc.pw.toml"
-hash = "670f1a28574530a2837d0bbf8472953f33ab4549d4498984ce52a4fbbafce961"
+hash = "6dd0f340e7b40b7706454e9b95aec992d376394b81806f3f5a8567a50ef2d6ff"
 metafile = true
 
 [[files]]
@@ -2105,7 +2105,7 @@ metafile = true
 
 [[files]]
 file = "mods/geophilic.pw.toml"
-hash = "3b16785abd2143fe835a87f6b88769193fa6b062938414274afdaebfc1e144ab"
+hash = "a92e5e574a285ae0af802e11312d2b5a51fcbb839760b0a9d959443d865af81a"
 metafile = true
 
 [[files]]
@@ -2425,7 +2425,7 @@ metafile = true
 
 [[files]]
 file = "mods/mes-moogs-end-structures.pw.toml"
-hash = "ee5855946e3212664f41c2f56ca83519f0ab9b3a2ecdd0d21126a38db1e0805b"
+hash = "fd8e2f375013cfe3880b9f5557feaa9870fcd8873fa54bce0829c709237d7c37"
 metafile = true
 
 [[files]]
@@ -2680,7 +2680,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-undergarden.pw.toml"
-hash = "f2de1921fffce777d1db08fbe3b8df0b5025e88f2c73e986452207a5c233af74"
+hash = "f7111c789a8faae481125397ac464cc7f43e555628ce41d3f6af2d03a57c4819"
 metafile = true
 
 [[files]]
