@@ -1,0 +1,33 @@
+# Keep But Penalty 2.1.0 Configuration
+# All 13 options match the in-game Config Screen 1:1. Changes take effect immediately.
+# To exempt specific items from durability wear, add them to the #keep_but_penalty:excluded item tag.
+
+[death]
+# Project keepInventory=true during player death/respawn without changing the world gamerule.
+keepInventory = true
+# Skip penalties when killed by another player (inventory is still kept if keepInventory = true).
+skipOnPvp = false
+# Fraction of total experience kept after death (0.0 to 1.0; 1.0 disables XP penalty, default 0.75).
+experienceKeepRatio = 0.75
+# Minimum food level restored on respawn (0 to 20; 20 restores vanilla full hunger, default 6).
+minRespawnFoodLevel = 6
+# Respawn Weakness I durations (seconds) by consecutive death ([] disables, 0 skips that death, e.g. [0, 30, 60, 120]).
+respawnDebuffDurationsSecondsByDeath = []
+# Seconds without dying before the consecutive-death streak resets (60 to 86400, default 600).
+respawnDebuffStreakResetSeconds = 600
+# Show a concise Actionbar summary of death penalties after respawning.
+showRespawnSummary = true
+
+[durability]
+# Fraction of max durability removed on death (0.0 to 1.0; 0.0 disables durability penalty, default 0.10).
+durabilityPercent = 0.1
+# Allow items reaching max damage to break via vanilla hurtAndBreak (false clamps at 1 durability left).
+allowBreak = false
+# Apply durability penalty to equipped armor, main-hand, and off-hand items.
+damageEquipped = true
+# Apply durability penalty to equipped accessories (Curios / Trinkets / Accessories, auto-detected).
+damageAccessories = true
+# Apply durability penalty to damageable items in hotbar slots (0-8).
+damageHotbar = true
+# Apply durability penalty to damageable items in main inventory slots (9-35, excluding hotbar).
+damageInventory = false

@@ -16,7 +16,7 @@
 	#If set to true, the 'Allowed Screens' option will work as a Blacklist rather than a Whitelist. WARNING: Use at your own risk as some mods may not support this.
 	"Use Screen List Blacklist" = false
 	#Set to false to disable the popup message telling you that you can config quark in the q menu
-	"Enable Onboarding" = true
+	"Enable Onboarding" = false
 	#The amount of slots the chest button system should seek when trying to figure out if a container should be eligible for them.
 	"Chest Button Slot Target" = 27
 	#Set this to false to not show the Quark Programmer Art resource pack in the resource pack selection screen
@@ -271,11 +271,11 @@
 		"Enable Pillar" = true
 
 [management]
-	"Automatic Tool Restock" = true
-	"Easy Transferring" = true
+	"Automatic Tool Restock" = false
+	"Easy Transferring" = false
 	"Expanded Item Interactions" = true
 	"Hotbar Changer" = true
-	"Inventory Sorting" = true
+	"Inventory Sorting" = false
 	"Item Sharing" = true
 	"Quick Armor Swapping" = true
 
@@ -1555,7 +1555,7 @@
 	"Back Button Keybind" = true
 	"Buckets Show Inhabitants" = true
 	Camera = true
-	"Chest Searching" = true
+	"Chest Searching" = false
 	"Elytra Indicator" = true
 	"Greener Grass" = true
 	"Improved Tooltips" = true

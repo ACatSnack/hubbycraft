@@ -1,10 +1,10 @@
 {
-	"dynamicCrosshair": true,
+	"dynamicCrosshair": false,
 	"disableDebugCrosshair": false,
 	"thirdPersonCrosshair": false,
 	"hideWithScreen": true,
 	"hideWithMap": true,
-	"fixCenteredCrosshair": false,
+	"fixCenteredCrosshair": true,
 	"crosshairConfig": {
 		"onBlock": true,
 		"onInteractableBlock": true,
@@ -24,7 +24,7 @@
 	},
 	"color": {
 		"overrideColor": false,
-		"customColor": -5588020,
+		"customColor": -4881409,
 		"enableBlend": true
 	},
 	"dynamicCrosshairStyle": true,

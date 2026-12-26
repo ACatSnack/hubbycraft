@@ -1,0 +1,12 @@
+filename = 'keep-but-penalty-2.1.0-1.21.1-neoforge.jar'
+name = 'Keep But Penalty'
+side = 'both'
+
+[download]
+hash = 'ae8dd91fe926d8293139e899c06b0f91207e487b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 10430788
+project-id = 1674315

@@ -1,8 +1,9 @@
 import hashlib, pathlib, re, sys, urllib.request, concurrent.futures as cf
-P = pathlib.Path('mods'); JARS = pathlib.Path('..') / 'mods'
+DIRS = [(pathlib.Path('mods'), pathlib.Path('..') / 'mods'), (pathlib.Path('resourcepacks'), pathlib.Path('..') / 'resourcepacks')]
 bad, skipped, urls = [], [], []
 import tomllib
-for f in sorted(P.glob('*.pw.toml')):
+METAFILES = [(f, JARS) for P, JARS in DIRS for f in sorted(P.glob('*.pw.toml'))]
+for f, JARS in METAFILES:
     t = f.read_text()
     try: tomllib.loads(t)                      # the installer is strict: one malformed entry stops the whole sync
     except Exception as e: bad.append((f.name, 'INVALID TOML: ' + str(e))); continue
@@ -16,7 +17,7 @@ for f in sorted(P.glob('*.pw.toml')):
     m = re.search(r"^url = ['\"](.+)['\"]", t, re.M)
     if m: urls.append((f.name, m.group(1)))
     else: skipped.append(f.name)
-print(f"hash OK for {len(list(P.glob('*.pw.toml'))) - len(bad)} of {len(list(P.glob('*.pw.toml')))} metafiles; problems: {bad}")
+print(f"hash OK for {len(METAFILES) - len(bad)} of {len(METAFILES)} metafiles; problems: {bad}")
 if bad: sys.exit('stopping: fix the problems above before publishing')
 print("no direct URL (CurseForge metadata):", [s.replace('.pw.toml','') for s in skipped])
 def head(x):

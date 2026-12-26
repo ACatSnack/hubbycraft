@@ -1,0 +1,60 @@
+filename = 'letsdodynamictrees-0.1.0-beta.3.jar'
+name = "Dynamic Trees for Let's Do"
+side = 'both'
+
+[download]
+hash = 'e95b1060ab45e368a8a3fc13fcab818025bec7e3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9043982
+project-id = 1710609
+
+[[x-prismlauncher-dependencies]]
+addonId = '1399928'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '858691'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1689768'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '852512'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '704465'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '252818'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '864599'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '821483'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '962885'
+type = 'OPTIONAL'

@@ -1,0 +1,22 @@
+[hud]
+	showPrompts = true
+	showNames = true
+	showMessages = true
+	# Default: 0
+	# Range: -400 ~ 400
+	offsetX = 0
+	# Default: 0
+	# Range: -200 ~ 200
+	offsetY = 0
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	scale = 1.0
+
+[visuals]
+	animations = true
+	autoCamera = true
+	aimHead = true
+	blush = true
+	# Default: 0.05
+	# Range: 0.0 ~ 0.5
+	blushDepth = 0.05

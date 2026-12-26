@@ -1,0 +1,13 @@
+filename = 'cuddles-v1.3-1.21.1-neo.jar'
+name = 'Cuddles! mod & plugin'
+side = 'both'
+
+[download]
+hash = 'e0a8e526646ac52b694c014edc282ce62797fd139e9dd8834434cfbe81e4bca38685b113524087e3c2fc47886b7ea89094382b0475719e26c77c46d08fd33f8f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/n6yMv7kk/versions/J3n2hphT/cuddles-v1.3-1.21.1-neo.jar'
+
+[update.modrinth]
+mod-id = 'n6yMv7kk'
+version = 'J3n2hphT'

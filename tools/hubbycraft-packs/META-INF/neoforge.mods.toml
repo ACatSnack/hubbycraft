@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "hubbycraft_packs"
+version = "1.0.0"
+displayName = "Hubbycraft Resource Packs"
+authors = "Hubbycraft"
+description = '''Ships the modpack's own resource packs (dark inventory buttons, quiet Lootr warning) and keeps them switched on.'''
+
+[[dependencies.hubbycraft_packs]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.hubbycraft_packs]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "CLIENT"

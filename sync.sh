@@ -19,13 +19,17 @@ idx = set()
 for f in pathlib.Path('../mods/.index').glob('*.pw.toml'):
     m = re.search(r"^filename = ['\"](.*)['\"]\s*$", f.read_text(), re.M)
     if m: idx.add(m.group(1))
-missing = sorted(j.name for j in pathlib.Path('../mods').glob('*.jar') if j.name not in idx)
+missing = sorted(j.name for j in pathlib.Path('../mods').glob('*.jar') if j.name not in idx and not j.name.startswith('hubbycraft_packs-'))   # our own pack mod is copied below
 print('\n'.join('  ' + j for j in missing) or '  none')
 EOF
 
-echo "== rebuilding mods and config"
+echo "== rebuilding mods, resource packs and config"
 rm -f mods/*.pw.toml
 python3 -I tools/convert.py "$MC/mods/.index" mods
+rm -f resourcepacks/*.pw.toml; mkdir -p resourcepacks
+python3 -I tools/convert.py "$MC/resourcepacks/.index" resourcepacks     # downloaded resource packs, same way as mods
+rm -f mods/hubbycraft_packs-*.jar
+cp "$MC"/mods/hubbycraft_packs-*.jar mods/      # our own resource-pack mod (built by tools/hubbycraft-packs/build.sh): shipped as a plain file
 rm -rf config defaultconfigs
 git -C "$MC" ls-files -z config defaultconfigs | (cd "$MC" && xargs -0 -I{} cp --parents "{}" "$OLDPWD/")
 $PW refresh >/dev/null

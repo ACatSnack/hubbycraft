@@ -1,0 +1,76 @@
+{
+    "com.lincstoel.integratedui.client.IntegratedInventoryScreen": {
+        "buttonHints": {
+            "PROFILE_SELECTOR": {
+                "hide": true
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 12
+            },
+            "MOVE_TO_CONTAINER": {
+                "bottom": -12
+            },
+            "SORT": {
+                "horizontalOffset": 12
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 12
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 40,
+                "top": 326
+            },
+            "SETTINGS": {
+                "horizontalOffset": 40,
+                "top": 308
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.ContainerScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "bottom": 1
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 37,
+                "top": 1
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": -11,
+                "top": 1
+            },
+            "SORT": {
+                "horizontalOffset": -11,
+                "top": 1
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": -11,
+                "top": 1
+            }
+        }
+    },
+    "io.wispforest.accessories.client.gui.AccessoriesExperimentalScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": -6,
+                "bottom": -26
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 6,
+                "top": 92
+            },
+            "SORT": {
+                "horizontalOffset": -30,
+                "top": 2
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": -18,
+                "top": 13
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": -6,
+                "top": 24
+            }
+        }
+    }
+}

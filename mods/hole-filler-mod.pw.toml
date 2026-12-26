@@ -1,0 +1,17 @@
+filename = 'hole_filler_mod_1.3.0-neoforge-mc_1.21.1.jar'
+name = 'Hole Filler Mod'
+side = 'both'
+
+[download]
+hash = '8e3e9e83cdf57ee13a7cfa0057edf03d61e4fafcd89a32410e1fc6e03bed61bc50577fbf5a56a9be502da8a8a6a0cce3acad9983f8433e55775c4c7e53629707'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/F3WCdx29/versions/NLWHpFiF/hole_filler_mod_1.3.0-neoforge-mc_1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'F3WCdx29'
+version = 'NLWHpFiF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'

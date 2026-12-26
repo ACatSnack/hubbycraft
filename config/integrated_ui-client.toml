@@ -9,7 +9,7 @@ replaceInventoryScreen = true
 maxVisibleRows = 3
 #Whether the Curios/Accessories slot panel on the left of the inventory is open. Changes whenever you open
 #or close it, so it stays the way you left it.
-equipmentPanelOpen = true
+equipmentPanelOpen = false
 #Whether the band of backpack or container item slots above the main inventory is open. Changes whenever you
 #open or close it, so it stays the way you left it.
 containerBandOpen = true

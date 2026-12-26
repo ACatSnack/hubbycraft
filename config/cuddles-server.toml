@@ -1,0 +1,121 @@
+[survival_buffs]
+	#Gives players Regeneration I while hugging or near a campfire (set to false for zero healing)
+	comfortRegen = true
+	#Hugging warms up chilled players and thaws powder snow freezing (set to false to keep cold biomes dangerous)
+	thawFreezing = true
+	#Cuddling near a lit campfire boosts hug warmth and spawns cozy smoke and ember particles
+	campfireBonus = true
+
+[general]
+	#Players must have an empty main hand to start a cuddle
+	requireEmptyHand = true
+	#Maximum reach distance in blocks to send a hug request
+	# Default: 3.0
+	# Range: 1.0 ~ 8.0
+	requestRange = 3.0
+	#Distance in blocks before players drift too far apart and the cuddle ends
+	# Default: 2.5
+	# Range: 1.5 ~ 8.0
+	breakDistance = 2.5
+	#How many ticks before an unanswered hug request expires (20 ticks = 1 second)
+	# Default: 200
+	# Range: 40 ~ 1200
+	requestTimeoutTicks = 200
+	#Cooldown in ticks before a player can send another hug request
+	# Default: 60
+	# Range: 0 ~ 1200
+	requestCooldownTicks = 60
+	#Automatically turns players to look at each other when cuddling
+	facePartner = true
+	#Percentage of movement slowdown applied while hugging
+	# Default: 40.0
+	# Range: 0.0 ~ 80.0
+	hugSlowPercent = 40.0
+	#How far players can turn their head away before the hug breaks, in degrees
+	# Default: 110.0
+	# Range: 0.0 ~ 180.0
+	lookAwayDegrees = 110.0
+	#How many ticks players must look away before the hug breaks
+	# Default: 12
+	# Range: 0 ~ 200
+	lookAwayTicks = 12
+	#Seconds between floating heart particle bursts
+	# Default: 10.0
+	# Range: 0.0 ~ 300.0
+	heartSeconds = 10.0
+
+[surprise_grabs]
+	#Allow sneaking up behind someone to grab them (set to false for consent-only servers)
+	captureEnabled = true
+	#Maximum reach distance in blocks to sneak-grab someone from behind
+	# Default: 3.0
+	# Range: 1.0 ~ 8.0
+	captureRange = 3.0
+	#Cooldown in ticks after a grab attempt before you can try again
+	# Default: 200
+	# Range: 0 ~ 1200
+	captureCooldownTicks = 200
+	#How strictly behind the victim you must be to succeed at a grab (0.35 = must face their back)
+	# Default: 0.35
+	# Range: -1.0 ~ 1.0
+	notFacingDot = 0.35
+	#Minimum baseline hold strength so victims cannot escape in one single tap
+	# Default: 0.35
+	# Range: 0.0 ~ 0.9
+	holdFloor = 0.35
+	#Hard maximum duration in seconds for a grab before forced release (0 = unlimited until escape)
+	# Default: 0.0
+	# Range: 0.0 ~ 300.0
+	holdMaxSeconds = 0.0
+	#How much hold strength the grabber recovers each time they tap C
+	# Default: 0.035
+	# Range: 0.01 ~ 1.0
+	holdGainPerTap = 0.035
+	#Natural decay of hold strength per tick
+	# Default: 0.002
+	# Range: 0.0 ~ 0.1
+	holdDecayPerTick = 0.002
+	#How much escape progress the victim earns each time they tap X
+	# Default: 0.05
+	# Range: 0.01 ~ 1.0
+	escapeGainPerTap = 0.05
+	#Struggle heat generated per tap, accelerating escape the more the victim struggles
+	# Default: 0.25
+	# Range: 0.01 ~ 1.0
+	escapeHeatPerTap = 0.25
+	#Multiplier for struggle heat bonus on escape progress
+	# Default: 0.6
+	# Range: 0.0 ~ 3.0
+	escapeHeatBonus = 0.6
+	#How quickly struggle heat cools off per tick when not tapping
+	# Default: 0.02
+	# Range: 0.0 ~ 0.2
+	escapeHeatDecayPerTick = 0.02
+	#How many ticks a grab must remain calm before it melts into a mutual hug (90 ticks = 4.5 seconds)
+	# Default: 90
+	# Range: 0 ~ 400
+	consentConvertTicks = 90
+
+[group_hugs]
+	#Allow third and fourth players to pile into an existing cuddle
+	pileEnabled = true
+	#Maximum number of players allowed in a single cuddle group (up to 4)
+	# Default: 4
+	# Range: 2 ~ 4
+	maxParticipants = 4
+
+[safety_and_restrictions]
+	#Grace period in ticks after taking damage during which hugs and grabs are blocked (160 ticks = 8 seconds)
+	# Default: 160
+	# Range: 0 ~ 1200
+	combatGraceTicks = 160
+	#Prevents players who are standing still or away from being grabbed or spammed
+	afkProtect = true
+	#Seconds of inactivity before a player is considered AFK and protected
+	# Default: 180
+	# Range: 15 ~ 3600
+	afkProtectSeconds = 180
+	#List of dimension IDs where cuddling is disabled, write with quotes and commas like ["minecraft:the_end", "minecraft:the_nether"]
+	blockedWorlds = []
+	#List of player usernames or UUIDs who are immune to grabs and cuddles, write with quotes and commas like ["Steve", "Alex"]
+	immunePlayers = []

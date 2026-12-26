@@ -1,5 +1,10 @@
 [
   {"version":1},
+  {"ingredient":{"id":"minecraft:water_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mowziesmobs:bluff_rod"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"artifacts:charm_of_shrinking"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:butterfly","components":"{\"minecraft:bucket_entity_data\":{Variant:\"naturalist:monarch\"},\"minecraft:custom_data\":{Variant:\"naturalist:monarch\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"naturalist:capture_net"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"chipped:basalt_bricks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:netherrack"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"biomesoplenty:white_sand"},"type":"item_stack","bookmarkType":"INGREDIENT"},
