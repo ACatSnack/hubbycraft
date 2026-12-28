@@ -1,0 +1,17 @@
+filename = 'better_health_indicator-neoforge-1.21.1-1.0.0+mc1.21.1.jar'
+name = 'Better Health Indicator'
+side = 'both'
+
+[download]
+hash = 'ba01eaa915f7cb625921a2cd48c3fec99c2ccd31e297ce788a4335a3050302c566638914673a008116509c7f9d1ce860d91f3e5b849594cf3a12538b52220a76'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YWmFykpl/versions/2iA1DDxa/better_health_indicator-neoforge-1.21.1-1.0.0%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'YWmFykpl'
+version = '2iA1DDxa'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'

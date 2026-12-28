@@ -21,7 +21,7 @@ useWhiteList = false
 hostEnabled = true
 # Whether to enable Dialtone peer-to-peer connections as the host
 # default: true
-dialtoneHostEnabled = true
+dialtoneHostEnabled = false
 # Whether to enable Dialtone peer-to-peer connections as the player
 # default: true
 dialtonePlayerEnabled = true

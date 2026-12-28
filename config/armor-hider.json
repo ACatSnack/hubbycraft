@@ -109,6 +109,10 @@
         "minecraft:netherite_leggings": {
           "displayName": "Netherite Leggings",
           "shouldIgnore": false
+        },
+        "twilightforest:knightmetal_leggings": {
+          "displayName": "Spiritual Knightmetal Greaves of Fortitude",
+          "shouldIgnore": false
         }
       },
       "FEET": {
@@ -402,6 +406,82 @@
         },
         "minecraft:raw_gold": {
           "displayName": "Raw Gold",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_hoe": {
+          "displayName": "Diamond Hoe",
+          "shouldIgnore": false
+        },
+        "create:ochrum": {
+          "displayName": "Ochrum",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_sword": {
+          "displayName": "Diamond Sword",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_shovel": {
+          "displayName": "Diamond Shovel",
+          "shouldIgnore": false
+        },
+        "hole_filler_mod:throwable_hole_filler": {
+          "displayName": "Hole Filler",
+          "shouldIgnore": false
+        },
+        "minecraft:chest": {
+          "displayName": "Chest",
+          "shouldIgnore": false
+        },
+        "minecraft:lapis_lazuli": {
+          "displayName": "Lapis Lazuli",
+          "shouldIgnore": false
+        },
+        "bloomingnature:baobab_planks": {
+          "displayName": "Baobab Planks",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_axe": {
+          "displayName": "Diamond Axe",
+          "shouldIgnore": false
+        },
+        "minecraft:poppy": {
+          "displayName": "Poppy",
+          "shouldIgnore": false
+        },
+        "minecraft:dandelion": {
+          "displayName": "Dandelion",
+          "shouldIgnore": false
+        },
+        "minecraft:oxeye_daisy": {
+          "displayName": "Oxeye Daisy",
+          "shouldIgnore": false
+        },
+        "minecraft:bone": {
+          "displayName": "Bone",
+          "shouldIgnore": false
+        },
+        "bloomingnature:stripped_baobab_log": {
+          "displayName": "Stripped Baobab Log",
+          "shouldIgnore": false
+        },
+        "minecraft:lead": {
+          "displayName": "Lead",
+          "shouldIgnore": false
+        },
+        "sophisticatedbackpacks:gold_backpack": {
+          "displayName": "Gold Backpack",
+          "shouldIgnore": false
+        },
+        "minecraft:white_banner": {
+          "displayName": "Ominous Banner",
+          "shouldIgnore": false
+        },
+        "chipped:etched_calcite_bricks": {
+          "displayName": "Etched Calcite Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:cobblestone_stairs": {
+          "displayName": "Cobblestone Stairs",
           "shouldIgnore": false
         }
       }

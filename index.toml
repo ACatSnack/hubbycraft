@@ -170,7 +170,7 @@ hash = "c38a95a9d102ff17433f72595bd182758cd906f0609819f54dbd4d4b7fe6d3ed"
 
 [[files]]
 file = "config/armor-hider.json"
-hash = "51314d619258d00221787c9a3e3cbfda411ed15b87a4341bc25475532dd4efb4"
+hash = "0e632d2eda644479b31f3dd1ffdc2b7cc7c5d8bb9f44441594a25b4fb8c42088"
 
 [[files]]
 file = "config/artifacts/client.toml"
@@ -199,6 +199,10 @@ hash = "8f637884ea44aad4ea67c50c8a5e294558d8c958381495bf04911b7ff0f57c62"
 [[files]]
 file = "config/beachparty-startup.toml"
 hash = "0cb66b31e0d9eac337dc70947a95fc5fc9a5a2d240bc138b2765766ad77a8ed2"
+
+[[files]]
+file = "config/better_health_indicator.json"
+hash = "040db3581b7e62fa1029c90a5a92db1800502d196d85466ab8fa36a20f3ddbfe"
 
 [[files]]
 file = "config/bettercaves/README.txt"
@@ -541,6 +545,14 @@ file = "config/candlelight-common.toml"
 hash = "62c8a6de97428e0b125183460d49d48110130e2c68dfa85c1fc9a3079fe39741"
 
 [[files]]
+file = "config/carryon-client.toml"
+hash = "c3cbcb17ade590daf230373d51457732bc8d9dd1039f7947b6bf564e38df1d9c"
+
+[[files]]
+file = "config/carryon-common.toml"
+hash = "3a706f3f609d1e768dc985cbc5fb617242882c116307bec220d051b799b97ee1"
+
+[[files]]
 file = "config/cataclysm-client.toml"
 hash = "60a93fbbdd17a6775241f8227b34dbfa71da706bc905444fc3f8c6de0dcbaa4c"
 
@@ -618,7 +630,7 @@ hash = "1f278aff23dc7fcd200caf271ec82986e51cd3c56ca948e56f4a6138346592b9"
 
 [[files]]
 file = "config/cumulus_menus-client.toml"
-hash = "0a2ae414055da7afa5675bfe1f8d44e89b77c6f47ba730adb6502f0fc00606a6"
+hash = "9f25ef18d252a46fcc8caf9f98a801cbe83c2ad0d6b7fa38aaae152df7139c15"
 
 [[files]]
 file = "config/curios-client.toml"
@@ -674,7 +686,7 @@ hash = "da10b357ac3463325b636fb5754d414675ff874ccc124d9f3c87c96291709a04"
 
 [[files]]
 file = "config/e4mc/e4mc.toml"
-hash = "d5eae891d3f22d57f8de6c71458da8d6b49370ac21efb5a4349469efb7dbf9fe"
+hash = "f8e485c160325d0df3ff1e4550fa0afc6463bb393c7f358b0c0c75f6d5a62dbc"
 preserve = true
 
 [[files]]
@@ -767,7 +779,75 @@ hash = "b8dc90216465ad7b452d7ab439668df6cbc270452b937e13fe3ba7db01d64152"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "387c82bf9dd0551a2c868faec5de9eb60521f8cbd503a54befe09c8df66099d5"
+hash = "d40b9edcae121dae2d4173a434aa7a0ae9feea508aa367a1db013ed77f4da299"
+
+[[files]]
+file = "config/fancymenu/assets/hubbycraft_title.png"
+hash = "cb59d714f41b73d446d948caa14f0d3ad0f065d9ba143f9900a77bacffdf485d"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "241d9483ee14ae724614f72476d90ef96cd394cb4a21f74d61a7a301c926118b"
+
+[[files]]
+file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+hash = "051d700ea7ff1bd626063d60f9a9cd65a0af1fed5903706d1e70fce20bcb2495"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "01384dc21b2674b9da92596efdefb1da87e0edf160ce97e8e815f0e065f93acf"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
 file = "config/farm_and_charm-common.toml"
@@ -883,7 +963,7 @@ hash = "2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6"
 
 [[files]]
 file = "config/integrated_ui-client.toml"
-hash = "8d0f4fffe778d1ed229913ab611a177982343093e015d327d86fb30aad3ca0d0"
+hash = "2167e54324d1c405c5b367493a0e4f25438757f62c2451f15e3c75fd19970dc2"
 
 [[files]]
 file = "config/integrated_ui-server.toml"
@@ -1047,12 +1127,12 @@ preserve = true
 
 [[files]]
 file = "config/jei/world/local/New World (14)/bookmarks.json"
-hash = "db744ffe57b641a26b067019f7912efafe5ae3e063a90a6c7596d322d174deec"
+hash = "83ccd2e64df8a9f5824a9faec55dd71d4f59f692c506cd493f1f48ce37c7e1ca"
 preserve = true
 
 [[files]]
 file = "config/jei/world/local/New World (14)/lookupHistory.json"
-hash = "5b782043d8628b50daac90c45e56287e548f2b04b4d6f43296fdb8b92b5bb409"
+hash = "0b912a1c475add76fc1f4c23b35bc12fb7ab8735b6d868585c3a49b224f83c1b"
 preserve = true
 
 [[files]]
@@ -1065,12 +1145,32 @@ file = "config/keep_but_penalty.toml"
 hash = "64d0e4355417cea3d4635ad4fa626473a4c3ab58b0617f216153320c945d77fe"
 
 [[files]]
+file = "config/konkrete/locals/de_de.local"
+hash = "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef"
+
+[[files]]
+file = "config/konkrete/locals/en_us.local"
+hash = "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a"
+
+[[files]]
+file = "config/konkrete/locals/pl_pl.local"
+hash = "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8"
+
+[[files]]
+file = "config/konkrete/locals/pt_br.local"
+hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
+
+[[files]]
 file = "config/l2configs/l2core-client.toml"
 hash = "a605a2838f843537e1eabe55ba0a6f14e7e8fdedd8b72a80b4e599bb5bfe98f0"
 
 [[files]]
 file = "config/lambdynlights.toml"
 hash = "fdd6958ff17541c8d1c891bd1602088bb6888f41229e966387a07311f32ec6d9"
+
+[[files]]
+file = "config/last-world-panorama.json"
+hash = "c8fff37ad782f9e7763fee7988aa4ed4c1d5f8d936be6fc85c6d4994e28b7d1d"
 
 [[files]]
 file = "config/legendary_monsters-common.toml"
@@ -1349,6 +1449,14 @@ file = "config/rehooked-server.toml"
 hash = "fa22a850a3fb3986f99f2af7d039494a9f863c845f6f0b485de20e3e4e9d0d6e"
 
 [[files]]
+file = "config/seasonhud-client.toml"
+hash = "9bfc5899cf25a8916a5127dbfecbe6a9f72080db41f7c727b2f3bddf643355d9"
+
+[[files]]
+file = "config/seasonhud-server.toml"
+hash = "654db04976931b39bdfab1bb2aa0131593b21873651d79bcf6a7f1f5f1f9db5d"
+
+[[files]]
 file = "config/seedgen.json"
 hash = "7558692eff4cc4e15f8ce853d2ee557443d90b32a6680b25b7e1a9ca7ba77346"
 
@@ -1569,6 +1677,10 @@ file = "config/the_bumblezone/worldgen.toml"
 hash = "89eca1f77a70114ff7012ddfaac4329cdfbe31224ed52f0664c49b662e2c9182"
 
 [[files]]
+file = "config/trajectory_estimation-client.toml"
+hash = "39259bc439ef79525a2f8e4e130f44fb85c098ef49ae99d39559c5b0d20f1e16"
+
+[[files]]
 file = "config/transition.json"
 hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
 
@@ -1692,7 +1804,7 @@ preserve = true
 
 [[files]]
 file = "config/xaero/world-map/client.cfg"
-hash = "8c014cb70eac3d91f75d2c3efa5b02b7396f5b91f0315cfc888f2b9848b1862f"
+hash = "35533f1af152e497c484ffb5c515a783aba82dca5afa8ddedfe7c4b4f5b12ead"
 
 [[files]]
 file = "config/xaero/world-map/common.cfg"
@@ -1839,6 +1951,11 @@ hash = "5231788bd62e2cd55d278af8e988d0afd0933dc107d27c66f3c778b301849522"
 metafile = true
 
 [[files]]
+file = "mods/better-health-indicator.pw.toml"
+hash = "5fad3ded928b7ac079ecaab33d771e46e03caf8f42f5b9779bb5bb2c35b62386"
+metafile = true
+
+[[files]]
 file = "mods/bettercombatpunchyfix.pw.toml"
 hash = "71bf0d7fd843e6ba83de1cb0c93a30a5a1f825d1a99fabddae185fda2a448e71"
 metafile = true
@@ -1886,6 +2003,11 @@ metafile = true
 [[files]]
 file = "mods/caelus.pw.toml"
 hash = "0677ee53f2c26c37a4f26c02ba6b5400f4f57fb59bb5b8d770dd5a25e5f09adb"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "1322deeeeb99ba25fe64e84e80267baabd46de1cab5786119ddd413defa9dc75"
 metafile = true
 
 [[files]]
@@ -2114,6 +2236,11 @@ hash = "d0297e231379a7c185e9237098257d612587db5e9850c019227fd0a130ef5164"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "0289eafcf32c3ffb30bef37aa0ce182464cf2c7e4d78ac1a013eb79ddb5e32d5"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "c6d7eebdf3974d228f04fa5790e7fc40466d7b1fe309c142e9347f706c316816"
 metafile = true
@@ -2288,6 +2415,11 @@ hash = "e9f36fbe83afb7290d3ec4ffde7c37077f08f63e2d3f865a36c1efae6962d26c"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "8292b1a628f53753c66e4702848ef0e455566ea678f5ff0b34bcfc2ddf6d133f"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "a380727a302694844133053cf3f5a3f3d98469daa6168661e581bb05697beb59"
 metafile = true
@@ -2305,6 +2437,11 @@ metafile = true
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "12e3847506965d6e3dda7e140d127fcfe11cbf2bf4c6912a1d0ff7b8dd9c2b9f"
+metafile = true
+
+[[files]]
+file = "mods/last-world-panorama.pw.toml"
+hash = "b7214ddeb675dee7e989f06471a59d1b15a1b91545c062f0f3958f084d5eaac0"
 metafile = true
 
 [[files]]
@@ -2498,6 +2635,11 @@ hash = "6908f721e9a80489f4e81583685c486c8a2b244fc27ab0173139184f16af41d5"
 metafile = true
 
 [[files]]
+file = "mods/melody.pw.toml"
+hash = "490a77499a1bc4152c272ea7e90590dcd82689a5236097316ec9a5ef2661d743"
+metafile = true
+
+[[files]]
 file = "mods/mes-moogs-end-structures.pw.toml"
 hash = "fd8e2f375013cfe3880b9f5557feaa9870fcd8873fa54bce0829c709237d7c37"
 metafile = true
@@ -2653,6 +2795,11 @@ hash = "7bdcbf021f933870d13b9c28cbaf2d0c527d1438e4a10c371d1ac81f7479c8c0"
 metafile = true
 
 [[files]]
+file = "mods/seasonhud.pw.toml"
+hash = "0cb5449650969ed5f6d99c3624549af820da5bde65b0666e498f299dbef89a61"
+metafile = true
+
+[[files]]
 file = "mods/serene-seasons.pw.toml"
 hash = "e33e3f5074f3bda0c7cc685ca39695e82fd2f1b5ad78aec446b0f196e3806741"
 metafile = true
@@ -2755,6 +2902,11 @@ metafile = true
 [[files]]
 file = "mods/the-undergarden.pw.toml"
 hash = "f7111c789a8faae481125397ac464cc7f43e555628ce41d3f6af2d03a57c4819"
+metafile = true
+
+[[files]]
+file = "mods/trajectory-estimation.pw.toml"
+hash = "0ea1a4ae2a52dc38c71c01ed204f702e56778bbaf118146c5ad8357e5908d1a6"
 metafile = true
 
 [[files]]

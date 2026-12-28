@@ -1,7 +1,7 @@
 #Replace the player inventory screen with the integrated inventory, which shows a band of backpack or
 #container item slots above the main inventory and an equipment slot panel on its left. What they show is
 #set in the server config (integrated_ui-server.toml).
-replaceInventoryScreen = true
+replaceInventoryScreen = false
 #The maximum number of backpack, shulker box or sack rows shown at once. Larger ones can be scrolled.
 #Fewer rows are shown if the screen is too short.
 # Default: 3

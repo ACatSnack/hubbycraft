@@ -15,5 +15,14 @@
   {"ingredient":{"id":"minecraft:lead"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:cobblestone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:polished_tuff"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:silk_touch\":1}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"minecraft:silk_touch\":1}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:cobbled_deepslate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:dripstone_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:dark_oak_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"hole_filler_mod:filler_core","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"vinery:red_grape_seeds"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"exposure:photograph_frame","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"ironfurnaces:upgrades/upgrade_iron","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"waystones:warp_stone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:glass"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
