@@ -609,7 +609,7 @@ element {
 
 element {
   interactable = true
-  source = HubbyCraft v0.3.0
+  source = HubbyCraft v0.4.0
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true

@@ -1,12 +1,12 @@
 name = "Minecraft Modpack"
 author = "Moontail"
-version = "0.3.0"
+version = "0.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e4cb3201d677548fe3de3f65715ca9250f4ab6112da9c567c81b33813cdb646d"
+hash = "404571b40d8973267809f46a34f95b3ca40d784972c42fa92fdf009f0049748e"
 
 [versions]
 minecraft = "1.21.1"
