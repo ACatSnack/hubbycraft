@@ -686,7 +686,7 @@ hash = "da10b357ac3463325b636fb5754d414675ff874ccc124d9f3c87c96291709a04"
 
 [[files]]
 file = "config/e4mc/e4mc.toml"
-hash = "f8e485c160325d0df3ff1e4550fa0afc6463bb393c7f358b0c0c75f6d5a62dbc"
+hash = "4c20c2dd8c995654ee15d35de6be057bcf3b5fd8766cd86e563e3a49d4f048d3"
 preserve = true
 
 [[files]]
@@ -779,7 +779,7 @@ hash = "b8dc90216465ad7b452d7ab439668df6cbc270452b937e13fe3ba7db01d64152"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "d40b9edcae121dae2d4173a434aa7a0ae9feea508aa367a1db013ed77f4da299"
+hash = "c68a0261c878abc84cb7c362854d5a543f9b69bc8cd33633cf17d57543c57f13"
 
 [[files]]
 file = "config/fancymenu/assets/hubbycraft_title.png"
@@ -1062,12 +1062,12 @@ preserve = true
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "607c20ee217597f0e93a9f75960d050b00dbb3480b97f70644670907d9bfe384"
+hash = "773c51bc489ec719f8172dd1f07f899519f9895d6058d73ec821aa84ccd329ff"
 preserve = true
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "befdfec3016e16bac59a6e925d3229da11caee34744dd172bc3ff6f45a5d6636"
+hash = "aff97d46628c07cb5495ff21c4d2ef932d50bb159969b9b0b7726ec1fdf845ce"
 preserve = true
 
 [[files]]
@@ -1127,12 +1127,12 @@ preserve = true
 
 [[files]]
 file = "config/jei/world/local/New World (14)/bookmarks.json"
-hash = "83ccd2e64df8a9f5824a9faec55dd71d4f59f692c506cd493f1f48ce37c7e1ca"
+hash = "0861519e6ced375d5aac16ab1552f96e47b1d6fc028a0bec4ec27c3a7a6db52a"
 preserve = true
 
 [[files]]
 file = "config/jei/world/local/New World (14)/lookupHistory.json"
-hash = "0b912a1c475add76fc1f4c23b35bc12fb7ab8735b6d868585c3a49b224f83c1b"
+hash = "5a3791eef6878a66dcbcbc38a69b153b5399848d4569af3bcf8b7898b4b74094"
 preserve = true
 
 [[files]]
@@ -1386,7 +1386,7 @@ hash = "3ebcf586f07f363e3ee481a68874df59e55496e2c1fd82a14bd6bc20d5c2a74e"
 
 [[files]]
 file = "config/nvidium-config.json"
-hash = "5d8c0a477a68a2f68ae3e55491c9981e79089836b9fbb1a64de14de7fb5b29f3"
+hash = "a80ca0e43baa3d2e8254a1114be65062be6e3333a118baf6e1e0c0ae1ca80ee7"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -1507,18 +1507,6 @@ hash = "3eac1a871300bf80e53a48427678d7452d310fb41ab22d17999d51ebc89b510e"
 [[files]]
 file = "config/sophisticatedcore-common.toml"
 hash = "27aec200d7e8d144022f82f9378c271af2adcc3ed7e8cfd201bece9455049709"
-
-[[files]]
-file = "config/sophisticatedstorage-client.toml"
-hash = "dc326609de87d4077076e3769f248ac290ad0a4b289666ce37ba1aeea59bfa08"
-
-[[files]]
-file = "config/sophisticatedstorage-common.toml"
-hash = "8df2f88d3cfab410e346ca6109d701fa38df0d5ccbcb5ca63287c291652cff2e"
-
-[[files]]
-file = "config/sophisticatedstorage-server.toml"
-hash = "5ff6d1617d857a6a798e59f43b02bd7cc841fce5c46a71ec0ea4cd376ca12c07"
 
 [[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
@@ -1677,6 +1665,10 @@ file = "config/the_bumblezone/worldgen.toml"
 hash = "89eca1f77a70114ff7012ddfaac4329cdfbe31224ed52f0664c49b662e2c9182"
 
 [[files]]
+file = "config/toms_storage-common.toml"
+hash = "b54cd94393754928944a5705e3c3c783144efa6541231895482eb3e031834605"
+
+[[files]]
 file = "config/trajectory_estimation-client.toml"
 hash = "39259bc439ef79525a2f8e4e130f44fb85c098ef49ae99d39559c5b0d20f1e16"
 
@@ -1804,7 +1796,7 @@ preserve = true
 
 [[files]]
 file = "config/xaero/world-map/client.cfg"
-hash = "35533f1af152e497c484ffb5c515a783aba82dca5afa8ddedfe7c4b4f5b12ead"
+hash = "63cc0a7145214ee8f1b198bacc1ee79c548c1724b035f55ed1fb8118ced0df9b"
 
 [[files]]
 file = "config/xaero/world-map/common.cfg"
@@ -2835,11 +2827,6 @@ hash = "2fc482652c6ed24f849a53649b2eee2f2d05041aa0f144a075b036b891974e9d"
 metafile = true
 
 [[files]]
-file = "mods/sophisticated-storage.pw.toml"
-hash = "41c0f82c54547668c6c9df74809666c947e5dbea2ab6f0ffb790d744c7ce2e34"
-metafile = true
-
-[[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "72280329c452f05811e7ae8f22d50c61d6b5e059bb914cdcc5b494c6248cf02a"
 metafile = true
@@ -2902,6 +2889,11 @@ metafile = true
 [[files]]
 file = "mods/the-undergarden.pw.toml"
 hash = "f7111c789a8faae481125397ac464cc7f43e555628ce41d3f6af2d03a57c4819"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "b7877719a1301e4cdd1df9410c9bbd748194538c931286807bcdf6c24bfaf076"
 metafile = true
 
 [[files]]

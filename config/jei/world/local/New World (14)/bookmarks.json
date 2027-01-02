@@ -24,5 +24,11 @@
   {"recipe":"exposure:photograph_frame","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
   {"recipe":"ironfurnaces:upgrades/upgrade_iron","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
   {"recipe":"waystones:warp_stone","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
-  {"ingredient":{"id":"minecraft:glass"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"minecraft:glass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"furniture:baobab_shutter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"regions_unexplored:socotra_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:scroll","components":"{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:echoing_strikes\",index:0,level:2,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"apotheosis:gem","components":"{\"apotheosis:gem\":\"apotheosis:core/brawlers\",\"apotheosis:purity\":\"chipped\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"sophisticatedstorage:controller","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:redstone_torch"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
